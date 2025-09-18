@@ -1,1 +1,1 @@
-int MainFunction() {}
+int MANIFUNCTION() {}
