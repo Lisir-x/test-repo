@@ -1,1 +1,4 @@
-int MANIFUNCTION() {}
+int main()
+{
+    return 0;
+}
